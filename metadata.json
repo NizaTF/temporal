@@ -1,0 +1,6 @@
+{
+  "name": "QuestMod Studio",
+  "description": "Entorno de desarrollo y generador de paquetes .qmod en C++20 y Scotland2 para juegos VR en Meta Quest 3S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
